@@ -18,7 +18,7 @@ B.Tech, Computer Science and Engineering, Aug 2023 to 2027. CGPA 7.06/10.
 ## Projects
 
 - **[hr-analytics-dashboard](https://github.com/AFZAL-6920/hr-analytics-dashboard)**: Excel dashboard on IBM's 1,470-row HR attrition dataset: eight pivot tables, five slicers and twelve charts, with KPI cards driven by `GETPIVOTDATA`.
-- **[Fake review detection](https://github.com/AFZAL-6920/projects/blob/main/int375project.ipynb)**: Jupyter notebook that cleans a product review dataset and compares a logistic regression and a decision tree at telling fake reviews from genuine ones, with accuracy scores and confusion matrices.
+- **[Fake review detection](https://github.com/AFZAL-6920/fake-review-detection/blob/main/int375project.ipynb)**: Jupyter notebook that cleans a product review dataset and compares a logistic regression and a decision tree at telling fake reviews from genuine ones, with accuracy scores and confusion matrices.
 - **[user-authentication-website](https://github.com/AFZAL-6920/user-authentication-website)**: front-end file management app with sign-in, a per-user file list, favorites, trash and dark mode, built in HTML, CSS and JavaScript.
 
 ## Reach me
