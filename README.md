@@ -1,6 +1,6 @@
 # Mohd Afzal
 
-Final-year B.Tech Computer Science and Engineering student at Lovely Professional University, graduating in 2027. I build Excel dashboards and small web apps, and I am looking for entry-level data analyst and software engineering roles.
+Final-year B.Tech Computer Science and Engineering student at Lovely Professional University, graduating in 2027. I build dashboards in Excel and file interfaces in vanilla JavaScript, and I am applying for data analyst and software engineering roles.
 
 ## Education
 
@@ -17,9 +17,9 @@ B.Tech, Computer Science and Engineering, Aug 2023 to 2027. CGPA 7.06/10.
 
 ## Projects
 
-- **[hr-analytics-dashboard](https://github.com/AFZAL-6920/hr-analytics-dashboard)**: Excel dashboard on IBM's 1,470-row HR attrition dataset: eight pivot tables, five slicers and twelve charts, with KPI cards driven by `GETPIVOTDATA`.
-- **[Fake review detection](https://github.com/AFZAL-6920/fake-review-detection/blob/main/int375project.ipynb)**: Jupyter notebook that cleans a product review dataset and compares a logistic regression and a decision tree at telling fake reviews from genuine ones, with accuracy scores and confusion matrices.
-- **[user-authentication-website](https://github.com/AFZAL-6920/user-authentication-website)**: front-end file management app with sign-in, a per-user file list, favorites, trash and dark mode, built in HTML, CSS and JavaScript.
+- **[hr-analytics-dashboard](https://github.com/AFZAL-6920/hr-analytics-dashboard)**: an Excel dashboard over IBM's 1,470-row attrition dataset, with eight pivot tables, five slicers and twelve charts on one canvas. The KPI cards are `GETPIVOTDATA` formulas, so every card follows the slicer state instead of holding a copied number.
+- **[Fake review detection](https://github.com/AFZAL-6920/fake-review-detection/blob/main/int375project.ipynb)**: a Jupyter notebook that cleans a 10,000-review dataset and runs logistic regression, a decision tree and TF-IDF text models against it. It ends with the audit that showed why the dataset separates perfectly, and which accuracy figure is the one to quote.
+- **[user-authentication-website](https://github.com/AFZAL-6920/user-authentication-website)**: a file management interface in vanilla JavaScript with no framework or build step: sign-in with a simulated second factor, drag-and-drop upload with preview, client-side search, filtering and sorting, favourites, per-person sharing, encryption prompts and trash recovery.
 
 ## Reach me
 
