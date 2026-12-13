@@ -5,6 +5,7 @@ Final-year B.Tech Computer Science and Engineering student at Lovely Professiona
 ## Education
 
 **Lovely Professional University**, Punjab, India
+
 B.Tech, Computer Science and Engineering, Aug 2023 to 2027. CGPA 7.06/10.
 
 ## What I work with
