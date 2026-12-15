@@ -5,7 +5,7 @@
 <p align="center"><img src="assets/sec-overview.svg" width="640" alt="Overview"></p>
 
 <p align="center">
-  <a href="https://github.com/AFZAL-6920"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AFZAL-6920&theme=github_dark" width="312" alt="GitHub stats"></a>
+  <img src="assets/snapshot.svg" width="312" alt="Profile snapshot">
   &nbsp;&nbsp;<a href="https://github.com/AFZAL-6920?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AFZAL-6920&theme=github_dark" width="312" alt="Languages across repositories"></a>
 </p>
 
